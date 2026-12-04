@@ -1,0 +1,143 @@
+
+
+
+body {
+    background-color: rgb(143, 232, 248);
+    margin: 0;
+}
+
+#menu{ 
+    background-color:rgb(87, 178, 196);
+    width: 300px;
+    height: 1500px;
+    text-align: center;
+    box-shadow: 6px 6px 6px rgba(0,0,0, 0.4);
+    margin-top: -30px;
+}
+.logo{
+    margin-top: 50px;
+    border-radius: 50%;
+    border: 6px double #fff;
+    box-shadow: 6px 6px 6px rgba(0,0,0, 0.4);
+}
+h1, h2{
+    font-size: 1.8rem;
+    color: #faffff;
+    font-family: sans-serif;
+    text-shadow: 6px 6px 6px rgba(0,0,0, 0.4);
+}
+   p {
+    font-size: 1.1rem;
+   }
+
+   li {
+    font-size: 0.6rem;
+    font-family: sans-serif;
+   }
+   
+.links1 {
+color:#faffff;
+text-decoration:none;
+font-size:1.8rem;
+font-family:sans-serif;
+display:flex;
+flex-direction:column;
+padding:1rem 0;
+transition:all 0.3s ease;
+text-shadow:6px 6px 6px rgba(0,0,0, 0.4);
+}
+
+.links1:hover {
+color:aquamarine;
+background-color:cornflowerblue;
+font-size:2.1rem;
+font-weight:1.0rem;
+}
+
+header {
+    float: left;
+}
+
+.info01 {
+    background-color: rgb(87, 143, 196);
+    margin: 2rem 1rem 0.5rem 23rem;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    box-shadow: 6px 6px 6px rgba(0,0,0, 0.4);
+}
+
+.info02 {
+    background-color: rgb(87, 143, 196);
+    margin: 2rem 1rem 0.5rem 7rem;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    width: 200px;
+    height: 100px;
+    box-shadow: 6px 6px 6px rgba(0,0,0, 0.4);
+}
+
+.info03 {
+    background-color: rgb(87, 143, 196);
+    margin: 2rem 1rem 0.5rem 7rem;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    width: 200px;
+    height: 100px;
+    box-shadow: 6px 6px 6px rgba(0,0,0, 0.4);
+}
+
+.info04 {
+    background-color: rgb(87, 143, 196);
+    margin: 2rem 1rem 0.5rem 7rem;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    width: 200px;
+    height: 100px;
+    box-shadow: 6px 6px 6px rgba(0,0,0, 0.4);
+}
+
+.info05 {
+    background-color: rgb(87, 143, 196);
+    margin: 2rem 1rem 0.5rem 7rem;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    width: 200px;
+    height: 100px;
+    box-shadow: 6px 6px 6px rgba(0,0,0, 0.4);
+}
+
+.info06 {
+    background-color: rgb(87, 143, 196);
+    margin: 2rem 1rem 0.5rem 7rem;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    width: 200px;
+    height: 100px;
+    box-shadow: 6px 6px 6px rgba(0,0,0, 0.4);
+}
+
+.info07 {
+    background-color: rgb(87, 143, 196);
+    margin: 2rem 1rem 0.5rem 7rem;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    width: 200px;
+    height: 100px;
+    box-shadow: 6px 6px 6px rgba(0,0,0, 0.4);
+}
+    
+
+.info08 {
+    background-color: rgb(87, 143, 196);
+    margin: 2rem 1rem 0.5rem 7rem;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    width: 200px;
+    height: 100px;
+    box-shadow: 6px 6px 6px rgba(0,0,0, 0.4);
+}
+
+main {
+display: flex;
+flex-wrap: wrap;
+}

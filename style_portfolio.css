@@ -1,0 +1,13 @@
+.links2 { 
+    background-color: rgb(87, 143, 196);
+    margin: 0.6rem;
+    margin-top: 1rem;
+    margin-right: 23rem;
+    margin-left: 7rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    box-shadow: 6px 6px 6px rgba(0,0,0, 0.4);       
+    display: flex;
+    justify-content: space-evenly;
+
+}
